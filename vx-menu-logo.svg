@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1600" viewBox="0 0 1600 1600">
+  <rect width="1600" height="1600" fill="#000000"/>
+  <!-- Fantasma verde -->
+  <path d="M800 205 L1010 330 L1010 690 L905 600 L855 715 L800 625 L745 715 L695 600 L590 690 L590 330 Z" fill="#2ee62e"/>
+  <path d="M800 205 L1010 330 L900 300 Z" fill="#000000" opacity="0.18"/>
+  <path d="M800 205 L590 330 L700 300 Z" fill="#000000" opacity="0.18"/>
+  <path d="M640 430 L770 500 L730 545 L640 500 Z" fill="#000000"/>
+  <path d="M960 430 L830 500 L870 545 L960 500 Z" fill="#000000"/>
+  <!-- VX vermelho transparente -->
+  <text x="800" y="1015" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="360" font-weight="900" font-style="italic" letter-spacing="-18" fill="#ff0000" fill-opacity="0.55" stroke="#ff1a1a" stroke-width="5">VX</text>
+  <!-- MENU verde -->
+  <text x="815" y="1145" text-anchor="middle" font-family="Arial, sans-serif" font-size="105" font-weight="700" letter-spacing="72" fill="#2ee62e">MENU</text>
+  <!-- Botao vermelho transparente -->
+  <rect x="320" y="1235" width="960" height="105" rx="52" fill="#ff0000" fill-opacity="0.45" stroke="#ff1a1a" stroke-width="5"/>
+</svg>
